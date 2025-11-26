@@ -1,0 +1,74 @@
+css
+:root{
+    --accent:#0b6b5c;
+    --muted:#666;
+}
+body{
+    font-family:Inter,system-ui,Arial,Helvetica,sans-serif;
+    margin:0;
+    color:#111;
+}
+.container{
+    max-width:1000px;
+    margin:0 auto;
+    padding:24px;
+}
+.nav{
+    background:#0b6b5c;
+    color:white;
+}
+.nav-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+}
+.nav .links a{
+    margin-left:12px;
+    color:white;
+    text-decoration:none;
+}
+.hero{
+    background:url('/public/images/hero.jpg') center/cover no-repeat;
+    padding:60px 0;
+    color:white;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:16px;
+    margin-top:20px;
+}
+.card{
+    padding:18px;
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    max-width:600px;
+}
+.form input,.form textarea,.form select{
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+.form button{
+    background:var(--accent);
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+}
+.footer{
+    background:#f7f7f7;
+    padding:14px;
+    margin-top:24px;
+}
+.status{
+    margin-top:8px;
+    color:var(--muted);
+}
